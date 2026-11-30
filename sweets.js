@@ -1,5 +1,5 @@
 addIngredient("gummy_bear_head",{
-    color:["#FF5E7B", "#FF9B5E", "#FFC95E", "#CCFF5E", "#5EFFA1", "#5ECEFF", "#B65EFF"],
+    color:["#FF5E7B", "#FF9B5E", "#FFC95E", "#CCFF5E", "#5EFFA1", "#5ECEFF", "#B65EFF", "2b1700"/*chocolate*/],
     shape:"circle_ears",
     type: "candy",
     meltPoint: 120,
